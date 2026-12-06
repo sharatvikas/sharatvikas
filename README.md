@@ -2,9 +2,9 @@
 
 # Hi, I'm Sarat 👋
 
-<a href="https://github.com/sharatvikas"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2B6CB0&center=true&vCenter=true&width=640&lines=Principal+Cloud+Engineer;AWS+Solutions+Architect+%C2%B7+CKA+Certified;Building+AI+tools+for+SRE+%26+platform+teams;Making+reliability+fun+to+learn+%E2%86%92+Ninefold" alt="Principal Cloud Engineer · AWS Solutions Architect · CKA Certified · Building AI tools for SRE & platform teams"></a>
+<a href="https://github.com/sharatvikas"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2B6CB0&center=true&vCenter=true&width=640&lines=Principal+Cloud+Engineer;CKA+Certified;Building+AI+tools+for+SRE+%26+platform+teams;Making+reliability+fun+to+learn+%E2%86%92+Ninefold" alt="Principal Cloud Engineer · CKA Certified · Building AI tools for SRE & platform teams"></a>
 
-**Principal Cloud Engineer** (SRE + cloud) | AWS Solutions Architect | CKA Certified | Boulder, CO
+**Principal Cloud Engineer** (SRE + cloud) | CKA Certified | Boulder, CO
 
 I build the platforms and tools that help engineering teams ship faster and sleep better at night.<br>Principal Cloud Engineer at [Sovrn](https://www.sovrn.com) on the cross-functional Application Cloud Enablement team: technical lead in practice for cloud platform, FinOps, security, CI/CD and the AI developer platform across 66 AWS accounts.
 
@@ -28,7 +28,7 @@ I build the platforms and tools that help engineering teams ship faster and slee
 | 2019 – 2022 | **DevOps Consultant**, AgreeYa Solutions | Kubernetes application platforms · Istio service mesh · CloudFormation + Ansible + Jenkins multi-environment pipelines |
 | 2017 – 2019 | **DevOps Engineer**, CoreHive Computing | Custom Kubernetes controllers & operators in **Go and Python** · self-healing infrastructure |
 
-**Certified:** CKA · AWS Solutions Architect – Associate &nbsp;·&nbsp; **Education:** MS Computer Science, Texas A&M University–Kingsville
+**Certified:** CKA &nbsp;·&nbsp; **Education:** MS Computer Science, Texas A&M University–Kingsville
 
 ## 🗂️ Projects at a glance
 
@@ -256,7 +256,7 @@ A **raga** is a melodic framework in Indian classical music: a set of notes (**s
 ## 🧰 Core Expertise
 
 ```
-Cloud          AWS (Solutions Architect) · EKS · ECS · VPC · Transit Gateway
+Cloud          AWS · EKS · ECS · VPC · Transit Gateway
                Route53 · CloudWatch · IAM · S3 · RDS
 
 Orchestration  Kubernetes (CKA) · Helm · Istio · ArgoCD · Crossplane
@@ -274,7 +274,6 @@ Languages      Python · Go · Bash · HCL
 
 ## 📜 Certifications
 
-- AWS Certified Solutions Architect – Associate
 - Certified Kubernetes Administrator (CKA)
 
 <details>
