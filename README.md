@@ -241,12 +241,12 @@ A **raga** is a melodic framework in Indian classical music: a set of notes (**s
 <!-- RECENT:START -->
 | Project | What it is | Language | Last push |
 |---|---|---|---|
+| [**chaos-engineering-operator**](https://github.com/sharatvikas/chaos-engineering-operator) | Kubernetes operator for controlled chaos experiments — pod failures, network partitions, CPU/memory stress with SLO-aware safety gates and auto-rollback | Go | 2026-12-07 |
 | [**explainer-studio**](https://github.com/sharatvikas/explainer-studio) | Claude Code plugin: turn any folder of notes, questions or screenshots into researched, animated 1080p explainer videos and Shorts. | Python | 2026-12-07 |
 | [**k8s-ai-ops**](https://github.com/sharatvikas/k8s-ai-ops) | AI-powered Kubernetes operations assistant — Claude API + live cluster context for pod diagnosis, event explanation, and auto-remediation | Go | 2026-12-07 |
 | [**observability-as-code**](https://github.com/sharatvikas/observability-as-code) | Complete observability stack as code — Grafana dashboards, Prometheus rules, SLO framework, and AI-powered alert enrichment via Claude API | Jsonnet | 2026-12-07 |
 | [**sre-mcp-server**](https://github.com/sharatvikas/sre-mcp-server) | Production-grade MCP server for SRE operations — PagerDuty, Grafana, Kubernetes, and AWS CloudWatch tools for AI assistants | Python | 2026-12-07 ⭐ 1 |
 | [**aws-finops-intelligence**](https://github.com/sharatvikas/aws-finops-intelligence) | AI-driven AWS cost intelligence — anomaly detection, waste identification, rightsizing recommendations, and Terraform remediation snippets | Python | 2026-12-07 |
-| [**terraform-ai-guardian**](https://github.com/sharatvikas/terraform-ai-guardian) | AI-powered Terraform plan reviewer for GitHub Actions — security risks, blast radius, cost implications, and org standards drift detection | Python | 2026-12-07 |
 
 <sub>🤖 Updated automatically by GitHub Actions from my 6 most recently pushed public repos.</sub>
 <!-- RECENT:END -->
