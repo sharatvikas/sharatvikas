@@ -241,7 +241,7 @@ A **raga** is a melodic framework in Indian classical music: a set of notes (**s
 <!-- RECENT:START -->
 | Project | What it is | Language | Last push |
 |---|---|---|---|
-| [**pokemon-trade-helper**](https://github.com/sharatvikas/pokemon-trade-helper) | Personal Pokemon TCG want-list price tracker — TCGPlayer + eBay + email alerts | TypeScript | 2026-12-22 |
+| [**pokemon-trade-helper**](https://github.com/sharatvikas/pokemon-trade-helper) | Personal Pokemon TCG want-list price tracker — TCGPlayer + eBay + email alerts | TypeScript | 2026-12-23 |
 | [**k8s-ai-ops**](https://github.com/sharatvikas/k8s-ai-ops) | AI-powered Kubernetes operations assistant — Claude API + live cluster context for pod diagnosis, event explanation, and auto-remediation | Go | 2026-12-22 |
 | [**explainer-studio**](https://github.com/sharatvikas/explainer-studio) | Claude Code plugin: turn any folder of notes, questions or screenshots into researched, animated 1080p explainer videos and Shorts. | Python | 2026-12-22 |
 | [**sre-mcp-server**](https://github.com/sharatvikas/sre-mcp-server) | Production-grade MCP server for SRE operations — PagerDuty, Grafana, Kubernetes, and AWS CloudWatch tools for AI assistants | Python | 2026-12-22 ⭐ 1 |
